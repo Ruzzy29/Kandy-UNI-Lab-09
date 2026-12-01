@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class IT26102304Lab9Q2{
 	public static double circleArea(double radius){
-		return (22.0/7.0)*radius*radius ;
+		return (22.0/7.0) * radius * radius ;
 	}
 public static void main(String[]args){	
 Scanner input=new Scanner(System.in);		
